@@ -1,5 +1,2 @@
-indicators and the following functions:
-isPositiveStop()
-analyseNewStopLoss()
-analyseNewTakeProfit()
-analyseTrend()
+增加天花板指标：
+当接近天花板时谨慎开仓、适当平仓。
