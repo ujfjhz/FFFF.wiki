@@ -1,0 +1,3 @@
+ATR
+
+The volatility is used to evaluate the potential for variation of a currency pair. For example, for intraday trading, it may appear more interesting to choose a pair which offers high volatility. Another use may be as an aid to fix the levels of objective or stop-loss, to place an intraday objective at 2 or 3 times the volatility may be a risky strategy; conversely, one may estimate that an objective of at least one times the volatility has more chance of being achieved. 
