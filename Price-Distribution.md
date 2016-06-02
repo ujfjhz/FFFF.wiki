@@ -1,0 +1,1 @@
+https://www.mataf.net/en/forex/tools/price-distribution
