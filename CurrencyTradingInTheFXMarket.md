@@ -1,0 +1,1 @@
+[CurrencyTradingInTheFXMarket](https://www.diva-portal.org/smash/get/diva2:325611/FULLTEXT01.pdf)
